@@ -7,7 +7,8 @@
 
 namespace BjyProfiler\Db\Profiler;
 
-use Laminas\Log\Logger;
+use Psr\Log\LoggerInterface;
+use Psr\Log\LogLevel;
 
 class LoggingProfiler extends Profiler
 {
@@ -18,7 +19,7 @@ class LoggingProfiler extends Profiler
     /**
      * @var int
      */
-    protected $priority = Logger::DEBUG;
+    protected $priority = LogLevel::DEBUG;
     /**
      * How many query profiles could be stored in memory.
      * Useful for long-running scripts with tons of queries that can take all the memory.
@@ -50,7 +51,7 @@ class LoggingProfiler extends Profiler
      * @param bool   $enabled
      * @param array  $options
      */
-    public function __construct(Logger $logger, $enabled = true, array $options = [])
+    public function __construct(LoggerInterface $logger, $enabled = true, array $options = [])
     {
         parent::__construct($enabled);
         $this->setLogger($logger);
@@ -141,7 +142,7 @@ class LoggingProfiler extends Profiler
      * @param Logger $logger
      * @return static
      */
-    public function setLogger(Logger $logger)
+    public function setLogger(LoggerInterface $logger)
     {
         $this->logger = $logger;
         return $this;
