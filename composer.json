@@ -29,10 +29,10 @@
         }
     ],
     "require": {
-        "php": "^7.0 || ^8.0",
-        "laminas/laminas-servicemanager": "^3.0.3",
-        "laminas/laminas-modulemanager": "^2.7",
-        "laminas/laminas-db": "^2.7",
+        "php": "^8.4 || ^8.5",
+        "laminas/laminas-servicemanager": "^3.25",
+        "laminas/laminas-modulemanager": "^2.19",
+        "laminas/laminas-db": "^2.22",
         "monolog/monolog": "^3.14"
     },
     "autoload": {
@@ -47,7 +47,7 @@
         }
     },
     "require-dev": {
-        "phpunit/phpunit": "^6.0",
-        "laminas/laminas-mvc": "^3.0"
+        "phpunit/phpunit": ">=6.0",
+        "laminas/laminas-mvc": ">=3.0"
     }
 }
